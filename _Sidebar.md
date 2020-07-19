@@ -56,3 +56,5 @@
 ### Filters
 ### Forms
 ### WP Lists
+### Shortcodes
+### Widgets
