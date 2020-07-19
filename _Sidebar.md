@@ -8,6 +8,7 @@
 * Create a Route
 * Set Plugin Requirements
 * Translate Plugin Content
+* Create a View
 
 ### Post Types
 * Create a Custom Post Type
@@ -49,7 +50,7 @@
 ### Media
 ### Search
 ### Archive
-### Auhtor
+### Author
 ### Emails
 ### Actions
 ### Filters
